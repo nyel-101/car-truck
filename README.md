@@ -5,6 +5,7 @@ A project repository for car-truck.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `car&truck.py`
 - `furry/`
 - `fury/`
